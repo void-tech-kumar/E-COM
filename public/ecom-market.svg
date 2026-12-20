@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 350" fill="none">
+<title>Illustration of an E-COM neighbourhood shop</title>
+<defs>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#593333" stroke-opacity=".16" stroke-width="1"/></pattern>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#643735" opacity=".3"/></pattern>
+  <clipPath id="awning"><path d="M123 108h340l40 63c3 8-12 16-27 15-13 0-21-7-23-10-6 7-15 10-26 10-10 0-18-4-23-10-5 6-13 10-25 10-11 0-18-5-24-10-5 6-13 10-25 10-11 0-21-5-25-11-5 6-13 11-26 11-10 0-19-4-23-10-6 6-14 10-25 10-11 0-20-4-24-10-6 6-15 10-25 10-11 0-19-3-25-10-5 6-14 10-24 10-15 0-26-6-24-13z"/></clipPath>
+</defs>
+<path fill="#f4b490" d="M0 0h590v350H0z"/><path fill="url(#grid)" d="M0 0h590v350H0z"/>
+<circle cx="445" cy="110" r="87" fill="#fce093"/><path d="M0 291c82-8 162-1 239 5 105 7 206-18 351-9v63H0z" fill="#e4967e"/>
+<ellipse cx="296" cy="315" rx="245" ry="17" fill="#9f5350" opacity=".28"/>
+<path d="M118 138h351v170H118z" fill="#fff3d9" stroke="#542d2d" stroke-width="3"/>
+<path d="M469 143l27-16v171l-27 10z" fill="#bf7160" stroke="#542d2d" stroke-width="3"/>
+<path d="M125 267h336M138 271v27m44-27v27m47-27v27m47-27v27m45-27v27m46-27v27m43-27v27m36-27v27" stroke="#c97866" stroke-width="2"/>
+<rect x="144" y="181" width="155" height="80" rx="3" fill="#79a394" stroke="#542d2d" stroke-width="3"/>
+<path d="M153 236h137v19H153z" fill="#699282"/><path d="M177 194h34l3 22h-40z" fill="#fce093" stroke="#542d2d" stroke-width="2"/><path d="M182 197c-1-12 20-12 21 0" stroke="#542d2d" stroke-width="2"/>
+<path d="M222 207h32v20h-32z" fill="#efb384" stroke="#542d2d" stroke-width="2"/><path d="M235 207v20m8-12h5" stroke="#542d2d" stroke-width="1.7"/>
+<path d="M256 199h24v28h-24z" fill="#fbe9c6" stroke="#542d2d" stroke-width="2"/><path d="M267 202v22M145 231h153m-75-49v79" stroke="#542d2d" stroke-width="2"/>
+<path d="M324 177h112v131H324z" fill="#a44440" stroke="#542d2d" stroke-width="3"/>
+<rect x="336" y="194" width="88" height="73" rx="2" fill="#83ac9c" stroke="#542d2d" stroke-width="2"/>
+<path d="M381 194v73m-45-32h88" stroke="#542d2d" stroke-width="2"/><path d="M409 282h14m-7-4v8" stroke="#f9dc9b" stroke-width="3" stroke-linecap="round"/>
+<path d="M120 104l31-29h326l-13 33" fill="#df925f" stroke="#542d2d" stroke-width="3"/>
+<rect x="217" y="45" width="158" height="48" rx="10" fill="#542d2d" stroke="#542d2d" stroke-width="2" transform="rotate(-3 217 45)"/>
+<text x="294" y="73" fill="#fff3d9" font-size="29" font-weight="800" font-family="sans-serif" text-anchor="middle" letter-spacing="2" transform="rotate(-3 294 70)">E-COM</text>
+<g clip-path="url(#awning)">
+  <path d="M79 103h443v88H79z" fill="#fff3d9"/>
+  <path d="M121 105h39l-22 87H94zm75 0h34l-14 87h-38zm72 0h35l2 87h-37zm72 0h34l17 87h-37zm67 0h37l33 87h-39zm68 0h37l22 87h-17z" fill="#a44440"/>
+  <path d="M85 167h425v24H85z" fill="url(#dots)"/>
+</g>
+<path d="M123 108h340l40 63c3 8-12 16-27 15-13 0-21-7-23-10-6 7-15 10-26 10-10 0-18-4-23-10-5 6-13 10-25 10-11 0-18-5-24-10-5 6-13 10-25 10-11 0-21-5-25-11-5 6-13 11-26 11-10 0-19-4-23-10-6 6-14 10-25 10-11 0-20-4-24-10-6 6-15 10-25 10-11 0-19-3-25-10-5 6-14 10-24 10-15 0-26-6-24-13z" stroke="#542d2d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M77 258h62l8 58H68z" fill="#eab768" stroke="#542d2d" stroke-width="3"/><path d="M91 270c-4-30 32-32 33-2" stroke="#542d2d" stroke-width="3" stroke-linecap="round"/>
+<path d="M106 282l4 7 8 1-6 5 2 8-8-5-7 5 1-8-6-5 8-1z" fill="#a44440"/>
+<path d="M470 275h68v39h-68z" fill="#f3cb85" stroke="#542d2d" stroke-width="3"/><path d="M463 273l21-12h66l-12 14h-75z" fill="#fff1cd" stroke="#542d2d" stroke-width="2.5"/>
+<path d="M500 274v40m15-32v11h18" stroke="#542d2d" stroke-width="2"/><path d="M476 296h12m-12 6h8" stroke="#542d2d" stroke-width="2" stroke-linecap="round"/>
+<path d="M65 95v21m-10-10h20m463 14v18m-9-9h18M117 44v13m-6-7h13" stroke="#542d2d" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M518 64l8 10 14-19" stroke="#355f51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 319h500" stroke="#542d2d" stroke-width="2" stroke-linecap="round"/>
+</svg>
