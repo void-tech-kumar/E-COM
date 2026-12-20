@@ -37,9 +37,10 @@ export async function addToCart(form) {
   const user=await requireUser(), id=field(form,'id');
   if (!user.emailVerified || !validId(id)) redirect('/products');
   const error=await db().begin(async sql=>{
-    const [product]=await sql`SELECT p.shop_id,p.stock FROM products p JOIN shop_applications s ON s.id=p.shop_id
+    const [product]=await sql`SELECT p.shop_id,p.stock,s.applicant_id FROM products p JOIN shop_applications s ON s.id=p.shop_id
       WHERE p.id=${id} AND p.active AND s.status='approved'`;
     if (!product || product.stock<1) return 'This product is no longer available.';
+    if (product.applicant_id===user.id) return 'You cannot buy products from your own shop.';
     await sql`INSERT INTO carts (customer_id,shop_id) VALUES (${user.id},${product.shop_id})
       ON CONFLICT (customer_id) WHERE NOT checked_out DO NOTHING`;
     const [cart]=await sql`SELECT id,shop_id FROM carts WHERE customer_id=${user.id} AND NOT checked_out FOR UPDATE`;
@@ -87,7 +88,7 @@ export async function placeOrder(form) {
       const [existing]=await sql`SELECT id FROM orders WHERE cart_id=${cart.id}`;
       return {id:existing?.id};
     }
-    const [shop]=await sql`SELECT id FROM shop_applications WHERE id=${cart.shop_id} AND status='approved' FOR SHARE`;
+    const [shop]=await sql`SELECT id FROM shop_applications WHERE id=${cart.shop_id} AND status='approved' AND applicant_id<>${user.id} FOR SHARE`;
     if (!shop) return {error:'This shop is not taking orders.'};
     const lines=await sql`SELECT p.id,p.name,p.price_paise,p.stock,p.active,p.shop_id,c.quantity
       FROM cart_items c JOIN products p ON p.id=c.product_id WHERE c.cart_id=${id} ORDER BY p.id FOR UPDATE OF p`;
